@@ -16,4 +16,5 @@ api.getPing(player); //Returns an integer of the player's Ping using Reflection
 @EventHandler
 public void onLag(ServerLagEvent e) {
   Bukkit.getServer().broadcastMessage("Oh my god the player is lagging, HELPP!! TPS: " + e.getTPS());
+}
 ```
