@@ -1,0 +1,25 @@
+/cardinal actionbar <player/all> <text> - Send an Actionbar message to a player or everyone
+
+/cardinal alert <message> - Send a message to all the staff members
+
+/cardinal ban <player> <duration> <reason> - Ban a player from the Server
+
+/cardinal clear - Clear the chat
+
+/cardinal kick <player> <reason> - Kick a player from the Server
+
+/cardinal menu - Open the Cardinal Menu
+
+/cardinal mute <player> <duration> <reason> - Mute a player
+
+/cardinal reload - Reload the plugin
+
+/cardinal report <player> - Report a player
+
+/cardinal reports - Check the reports
+
+/cardinal title <player/all> <title> - Send a title to a player or everyone
+
+/cardinal unban <player> - Unban a banned player
+
+/cardinal unmute <player> - Unmute a muted player
