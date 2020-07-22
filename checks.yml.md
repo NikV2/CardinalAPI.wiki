@@ -59,13 +59,13 @@ killaura:
   vl_weight: 4
 
   # Would you like to cancel the Player's action if he fails this Check?
-  cancel: true
+  cancel: false
 
   # If a Player exceeds this Value, Cardinal will notify the Staff Members
-  min_vl: 18
+  min_vl: 14
 
   # If a Player exceeds this Value, Cardinal will punish the Player and Reset his Violations
-  max_vl: 34
+  max_vl: 28
 
   # The command to be executed when a Player exceeds the Max Violation Value
   command: cardinal kick %player% KillAura
