@@ -55,6 +55,9 @@ killaura:
   # Should we enable this module?
   pattern: true
 
+  # Should we enable this module?
+  invalid_angle: true
+
   # How many Violations should be added if a player fails this Check?
   vl_weight: 4
 
@@ -62,10 +65,10 @@ killaura:
   cancel: false
 
   # If a Player exceeds this Value, Cardinal will notify the Staff Members
-  min_vl: 14
+  min_vl: 18
 
   # If a Player exceeds this Value, Cardinal will punish the Player and Reset his Violations
-  max_vl: 28
+  max_vl: 34
 
   # The command to be executed when a Player exceeds the Max Violation Value
   command: cardinal kick %player% KillAura
@@ -89,10 +92,10 @@ criticals:
   cancel: true
 
   # If a Player exceeds this Value, Cardinal will notify the Staff Members
-  min_vl: 20
+  min_vl: 16
 
   # If a Player exceeds this Value, Cardinal will punish the Player and Reset his Violations
-  max_vl: 45
+  max_vl: 24
 
   # The command to be executed when a Player exceeds the Max Violation Value
   command: cardinal kick %player% Invalid Criticals
