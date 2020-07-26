@@ -76,14 +76,14 @@ velocity:
   # How many Violations should be added if a player fails this Check?
   vl_weight: 4
 
+  # If a Player exceeds this Value, Cardinal will notify the Staff Members
+  min_vl: 12
+
   # If a Player exceeds this Value, Cardinal will punish the Player and Reset his Violations
   max_vl: 24
 
   # The command to be executed when a Player exceeds the Max Violation Value
   command: cardinal kick %player% Abnormal Velocity
-
-# If a Player exceeds this Value, Cardinal will notify the Staff Members
-velocity_min_vl: 12
 
 # Timer Check
 timer:
