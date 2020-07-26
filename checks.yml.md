@@ -44,13 +44,7 @@ killaura:
   yaw: true
 
   # Should we enable this module?
-  reach: true
-
-  # Should we enable this module?
   wallhit: true
-
-  # Should we enable this module?
-  hitbox: true
 
   # Should we enable this module?
   pattern: true
@@ -73,6 +67,42 @@ killaura:
   # The command to be executed when a Player exceeds the Max Violation Value
   command: cardinal kick %player% KillAura
 
+# Velocity Check
+velocity:
+
+  # Should we enable this check?
+  enabled: true
+
+  # How many Violations should be added if a player fails this Check?
+  vl_weight: 4
+
+  # If a Player exceeds this Value, Cardinal will punish the Player and Reset his Violations
+  max_vl: 24
+
+  # The command to be executed when a Player exceeds the Max Violation Value
+  command: cardinal kick %player% Abnormal Velocity
+
+# If a Player exceeds this Value, Cardinal will notify the Staff Members
+velocity_min_vl: 12
+
+# Timer Check
+timer:
+
+  # Should we enable this check?
+  enabled: true
+
+  # How many Violations should be added if a player fails this Check?
+  vl_weight: 2
+
+  # If a Player exceeds this Value, Cardinal will notify the Staff Members
+  min_vl: 8
+
+  # If a Player exceeds this Value, Cardinal will punish the Player and Reset his Violations
+  max_vl: 16
+
+  # The command to be executed when a Player exceeds the Max Violation Value
+  command: cardinal kick %player% Timer
+
 # Criticals Check
 criticals:
 
@@ -92,10 +122,10 @@ criticals:
   cancel: true
 
   # If a Player exceeds this Value, Cardinal will notify the Staff Members
-  min_vl: 16
+  min_vl: 15
 
   # If a Player exceeds this Value, Cardinal will punish the Player and Reset his Violations
-  max_vl: 24
+  max_vl: 25
 
   # The command to be executed when a Player exceeds the Max Violation Value
   command: cardinal kick %player% Invalid Criticals
