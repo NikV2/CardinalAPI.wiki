@@ -323,6 +323,9 @@ exploit:
   # Prevents unicode characters and ensures that the character limit wont be bypassed
   book_exploit: true
 
+  # Prevents some types of server crashers (This has been fixed in the Latest Versions of Minecraft
+  custompayload: true
+
   # Disabled Commands Properties
   disabled_commands:
 
