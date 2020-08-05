@@ -191,10 +191,10 @@ noswing:
   cancel: true
 
   # If a Player exceeds this Value, Cardinal will notify the Staff Members
-  min_vl: 15
+  min_vl: 20
 
   # If a Player exceeds this Value, Cardinal will punish the Player and Reset his Violations
-  max_vl: 30
+  max_vl: 40
 
   # The command to be executed when a Player exceeds the Max Violation Value
   command: cardinal kick %player% NoSwing Hacks
