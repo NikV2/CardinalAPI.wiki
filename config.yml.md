@@ -103,14 +103,17 @@ mute_settings:
 # General anti cheat settings
 anti_cheat:
 
+  # Would you like to completely disable Cardinal's Anti Cheat?
+  disable_anticheat: false
+
   # Would you like Cardinal's Anti Cheat to ignore Operators? (It's highly suggested you keep this off for Maximum Perfomance)
   ignore_operators: false
 
   # How often should Cardinal clear the player Violations?
-  violation_reset_interval: 90
+  violation_reset_interval: 300
 
   # If a Player's Ping is more or equal to this value he will be ignored (-1 to disable)
-  player_ping_threshold: 350
+  player_ping_threshold: 450
 
   # If the Server's TPS is less or equal to this value Cardinal's Anti Cheat will temporarily be disabled (-1 to disable)
   server_tps_threshold: 16.5
