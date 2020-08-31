@@ -176,10 +176,10 @@ speed:
   cancel: true
 
   # If a Player exceeds this Value, Cardinal will notify the Staff Members
-  min_vl: 30
+  min_vl: 20
 
   # If a Player exceeds this Value, Cardinal will punish the Player and Reset his Violations
-  max_vl: 70
+  max_vl: 50
 
   # The command to be executed when a Player exceeds the Max Violation Value
   command: cardinal kick %player% Movement Related Hacks
@@ -200,13 +200,31 @@ fly:
   cancel: true
 
   # If a Player exceeds this Value, Cardinal will notify the Staff Members
-  min_vl: 30
+  min_vl: 20
 
   # If a Player exceeds this Value, Cardinal will punish the Player and Reset his Violations
-  max_vl: 70
+  max_vl: 50
 
   # The command to be executed when a Player exceeds the Max Violation Value
   command: cardinal kick %player% Fly Related Hacks
+
+# Freecam Check
+freecam:
+
+  # Should we enable this check?
+  enabled: false
+
+  # How many Violations should be added if a player fails this Check?
+  vl_weight: 5
+
+  # If a Player exceeds this Value, Cardinal will notify the Staff Members
+  min_vl: 15
+
+  # If a Player exceeds this Value, Cardinal will punish the Player and Reset his Violations
+  max_vl: 25
+
+  # The command to be executed when a Player exceeds the Max Violation Value
+  command: cardinal kick %player% Freecam
 
 # NoSwing Check
 noswing:
