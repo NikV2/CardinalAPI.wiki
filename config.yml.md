@@ -106,6 +106,9 @@ anti_cheat:
   # Would you like to completely disable Cardinal's Anti Cheat?
   disable_anticheat: false
 
+  # Would you like Cardinal to hook to your Server's Anti Cheat? (This will add Violations to your Anti Cheat instead)
+  anticheat_hook: true
+
   # Would you like Cardinal's Anti Cheat to ignore Operators? (It's highly suggested you keep this off for Maximum Perfomance)
   ignore_operators: false
 
