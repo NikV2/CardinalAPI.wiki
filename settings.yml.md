@@ -34,15 +34,15 @@ optimization:
 
     # Worlds that Cardinal won't check into
     ignored_worlds:
-    - example_world
+      - example_world
 
     # Entities that Cardinal won't check for
     ignored_entities:
-    - villager
-    - painting
-    - armor_stand
-    - dropped_item
-    - item_frame
+      - villager
+      - painting
+      - armor_stand
+      - dropped_item
+      - item_frame
 
   # Would you like Cardinal to Execute specific actions if the Server's TPS exceed a specific Value?
   tps_protection:
@@ -94,25 +94,25 @@ chat:
 
     # Words listed below will trigger the Swear Filter
     blocked_words:
-    - fuck
-    - sex
-    - prick
-    - bastard
-    - penis
-    - ass
-    - cunt
-    - shit
-    - whore
-    - cock
-    - tits
-    - wanker
-    - dick
-    - pussy
-    - slut
-    - bitch
-    - nigga
-    - nigger
-    - kys
+      - fuck
+      - sex
+      - prick
+      - bastard
+      - penis
+      - ass
+      - cunt
+      - shit
+      - whore
+      - cock
+      - tits
+      - wanker
+      - dick
+      - pussy
+      - slut
+      - bitch
+      - nigga
+      - nigger
+      - kys
 
   # Anti Spam Properties
   anti_spam:
@@ -164,29 +164,29 @@ chat:
 
     # Words listed below will be hidden from the Console (Can save up some CPU Usage in certain scenarios)
     list:
-    - GameProfile
-    - Disconnected
-    - UUID of player
-    - logged in
-    - lost connection
-    - InitialHandler
-    - Title command successfully executed
+      - GameProfile
+      - Disconnected
+      - UUID of player
+      - logged in
+      - lost connection
+      - InitialHandler
+      - Title command successfully executed
 
   # Chat Emoji Properties (Feel free to add your own!)
   emojis:
     enabled: true
     '1':
       check: <3
-      replace: "\u2764"
+      replace: ❤
     '2':
       check: :/
-      replace: "\u32e1"
+      replace: ㋡
     '3':
       check: :(
-      replace: "\u2639"
+      replace: ☹
     '4':
       check: :)
-      replace: "\u263a"
+      replace: ☺
 
 # Report Settings
 reports:
@@ -208,63 +208,63 @@ reports:
       slot: 10
       reason: Cheating
       lore:
-      - ''
-      - '&7I Caught this Player Cheating'
-      - '&7On the Server!'
+        - ''
+        - '&7I Caught this Player Cheating'
+        - '&7On the Server!'
     '2':
       name: '&9&lSwearing'
       material: BOOK
       slot: 12
       reason: Swearing
       lore:
-      - ''
-      - '&7This Player is Swearing'
-      - '&7On the Server!'
+        - ''
+        - '&7This Player is Swearing'
+        - '&7On the Server!'
     '3':
       name: '&9&lHarassment'
       material: BOOK
       slot: 14
       reason: Harassment
       lore:
-      - ''
-      - '&7This Player is Harassing me and/or'
-      - '&7Another member of the Server'
+        - ''
+        - '&7This Player is Harassing me and/or'
+        - '&7Another member of the Server'
     '4':
       name: '&9&lExploiting'
       material: BOOK
       slot: 16
       reason: Exploiting
       lore:
-      - ''
-      - '&7This player has been Exploiting'
-      - '&7A Bug, Issue or Anything Related'
+        - ''
+        - '&7This player has been Exploiting'
+        - '&7A Bug, Issue or Anything Related'
     '5':
       name: '&9&lRacism'
       material: BOOK
       slot: 29
       reason: Racism
       lore:
-      - ''
-      - '&7This player is Expressing signs of Racism'
-      - '&7Racial Discrimination and/or Offensive Behavior'
+        - ''
+        - '&7This player is Expressing signs of Racism'
+        - '&7Racial Discrimination and/or Offensive Behavior'
     '6':
       name: '&9&lAdvertising'
       material: BOOK
       slot: 31
       reason: Advertising
       lore:
-      - ''
-      - '&7This player has been Advertising'
-      - '&7On the Server!'
+        - ''
+        - '&7This player has been Advertising'
+        - '&7On the Server!'
     '7':
       name: '&9&lOther'
       material: BOOK
       slot: 33
       reason: Other
       lore:
-      - ''
-      - '&7I am reporting this player'
-      - '&7For a different Reason'
+        - ''
+        - '&7I am reporting this player'
+        - '&7For a different Reason'
 
 # AntiBot Settings
 antibot:
@@ -299,10 +299,38 @@ antibot:
     # Would you like to enable Cardinal's VPN Check?
     enabled: true
 
-    # It is highly recommended that you make an account on
-    # https://proxycheck.io/dashboard and get a Free API Key in order to get
-    # An extra layer of Protection
-    proxy_key: ''
+    # https://proxycheck.io
+    proxycheck:
+
+      # Should we use this service?
+      enabled: true
+
+      # Optional API Key
+      key: ''
+
+    # https://iptrooper.net
+    iptrooper:
+
+      # Should we use this service?
+      enabled: true
+
+    # https://vpnblocker.net
+    vpnblocker:
+
+      # Should we use this service?
+      enabled: true
+
+      # Optional API Key
+      key: ''
+
+    # https://www.ip2location.com/
+    ip2proxy:
+
+      # Should we use this service?
+      enabled: true
+
+      # Optional API Key
+      key: demo
 
 # Exploit Settings
 exploit:
@@ -334,19 +362,19 @@ exploit:
 
     # Commands listed below will be disabled by Cardinal
     list:
-    - /pl
-    - /plugins
-    - /ver
-    - /version
-    - /about
-    - /icanhasbukkit
-    - /bukkit:?
-    - /bukkit:pl
-    - /bukkit:plugins
-    - /bukkit:about
-    - /bukkit:help
-    - /bukkit:ver
-    - /bukkit:version
-    - //calc
-    - //calculate
+      - /pl
+      - /plugins
+      - /ver
+      - /version
+      - /about
+      - /icanhasbukkit
+      - /bukkit:?
+      - /bukkit:pl
+      - /bukkit:plugins
+      - /bukkit:about
+      - /bukkit:help
+      - /bukkit:ver
+      - /bukkit:version
+      - //calc
+      - //calculate
 ```
