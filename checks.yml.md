@@ -55,6 +55,9 @@ killaura:
   # Should we enable this module?
   rotation: true
 
+  # Should we enable this module?
+  consistency: true
+
   # How many Violations should be added if a player fails this Check?
   vl_weight: 4
 
@@ -87,6 +90,27 @@ velocity:
 
   # The command to be executed when a Player exceeds the Max Violation Value
   command: cardinal kick %player% Abnormal Velocity
+
+# AutoClicker Check
+autoclicker:
+
+  # Should we enable this check?
+  enabled: true
+
+  # Should we enable this module?
+  a: true
+
+  # How many Violations should be added if a player fails this Check?
+  vl_weight: 4
+
+  # If a Player exceeds this Value, Cardinal will notify the Staff Members
+  min_vl: 8
+
+  # If a Player exceeds this Value, Cardinal will punish the Player and Reset his Violations
+  max_vl: 14
+
+  # The command to be executed when a Player exceeds the Max Violation Value
+  command: cardinal kick %player% AutoClicker
 
 # AutoFish Check
 autofish:
