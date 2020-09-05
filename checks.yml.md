@@ -44,9 +44,6 @@ killaura:
   yaw: true
 
   # Should we enable this module?
-  wallhit: true
-
-  # Should we enable this module?
   pattern: true
 
   # Should we enable this module?
@@ -196,8 +193,8 @@ speed:
   # How many Violations should be added if a player fails this Check?
   vl_weight: 2
 
-  # Would you like to cancel the Player's action if he fails this Check?
-  cancel: true
+  # How many times does the Player have to fail this check in order to set him back?
+  setback_fail_times: 4
 
   # If a Player exceeds this Value, Cardinal will notify the Staff Members
   min_vl: 20
@@ -220,8 +217,8 @@ fly:
   # How many Violations should be added if a player fails this Check?
   vl_weight: 2
 
-  # Would you like to cancel the Player's action if he fails this Check?
-  cancel: true
+  # How many times does the Player have to fail this check in order to set him back?
+  setback_fail_times: 4
 
   # If a Player exceeds this Value, Cardinal will notify the Staff Members
   min_vl: 20
