@@ -214,6 +214,9 @@ fly:
   # Should we enable this module?
   a: true
 
+  # Should we enable this module?
+  b: true
+
   # How many Violations should be added if a player fails this Check?
   vl_weight: 2
 
@@ -280,8 +283,8 @@ nofall:
   # How many Violations should be added if a player fails this Check?
   vl_weight: 5
 
-  # Would you like to cancel the Player's action if he fails this Check?
-  cancel: true
+  # How many times does the Player have to fail this check in order to set him back?
+  setback_fail_times: 4
 
   # If a Player exceeds this Value, Cardinal will notify the Staff Members
   min_vl: 25
