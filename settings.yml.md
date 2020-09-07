@@ -371,10 +371,6 @@ exploit:
   # Used for bypassing IP Whitelist (Enable if you're running BungeeCord)
   null_address: false
 
-  # Tricks the server into thinking that this player
-  # Has just enough health to Survive
-  health_spoof: true
-
   # Prevents unicode characters and ensures that the character limit wont be bypassed
   book_exploit: true
 
