@@ -32,7 +32,7 @@ killaura:
   angle: true
 
   # Should we enable this module?
-  impossible: true
+  post: true
 
   # Should we enable this module?
   direction: true
