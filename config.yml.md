@@ -49,6 +49,10 @@ discord:
   antibot: true
 
   # Would you like Cardinal to send Discord notifications
+  # When a player attempts to join using a VPN - Proxy?
+  vpn: true
+
+  # Would you like Cardinal to send Discord notifications
   # When a player gets Reported?
   reports: true
 
