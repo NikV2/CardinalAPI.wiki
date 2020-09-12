@@ -232,6 +232,36 @@ fly:
   # The command to be executed when a Player exceeds the Max Violation Value
   command: cardinal kick %player% Fly Related Hacks
 
+# BadPackets Check
+badpackets:
+
+  # Should we enable this check?
+  enabled: true
+
+  # Should we enable this module?
+  a: true
+
+  # Should we enable this module?
+  b: true
+
+  # Should we enable this module?
+  c: true
+
+  # How many Violations should be added if a player fails this Check?
+  vl_weight: 5
+
+  # Would you like to cancel the Player's action if he fails this Check?
+  cancel: true
+
+  # If a Player exceeds this Value, Cardinal will notify the Staff Members
+  min_vl: 25
+
+  # If a Player exceeds this Value, Cardinal will punish the Player and Reset his Violations
+  max_vl: 45
+
+  # The command to be executed when a Player exceeds the Max Violation Value
+  command: cardinal kick %player% BadPackets
+
 # Freecam Check
 freecam:
 
