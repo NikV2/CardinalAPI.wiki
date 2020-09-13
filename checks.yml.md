@@ -97,6 +97,15 @@ autoclicker:
   # Should we enable this module?
   a: true
 
+  # AutoClicker B Module
+  b:
+
+    # Should we enable this module?
+    enabled: true
+
+    # How many Clicks per Second a player needs to go above in order to fail this check?
+    max_cps: 19
+
   # How many Violations should be added if a player fails this Check?
   vl_weight: 4
 
@@ -247,6 +256,9 @@ badpackets:
   # Should we enable this module?
   c: true
 
+  # Should we enable this module?
+  d: true
+
   # How many Violations should be added if a player fails this Check?
   vl_weight: 5
 
@@ -280,11 +292,14 @@ freecam:
   # The command to be executed when a Player exceeds the Max Violation Value
   command: cardinal kick %player% Freecam
 
-# NoSwing Check
-noswing:
+# Reach Check
+reach:
 
   # Should we enable this check?
   enabled: true
+
+  # Maximum reach distance (Survival only)
+  max_reach: 3.5
 
   # How many Violations should be added if a player fails this Check?
   vl_weight: 5
@@ -293,13 +308,13 @@ noswing:
   cancel: true
 
   # If a Player exceeds this Value, Cardinal will notify the Staff Members
-  min_vl: 20
+  min_vl: 15
 
   # If a Player exceeds this Value, Cardinal will punish the Player and Reset his Violations
-  max_vl: 40
+  max_vl: 25
 
   # The command to be executed when a Player exceeds the Max Violation Value
-  command: cardinal kick %player% NoSwing Hacks
+  command: cardinal kick %player% Reach Hacks
 
 # NoFall Check
 nofall:
