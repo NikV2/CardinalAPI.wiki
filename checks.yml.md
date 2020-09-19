@@ -280,6 +280,9 @@ freecam:
   # Should we enable this check?
   enabled: false
 
+  # How often should the Checking task run? (In ticks)
+  interval: 80
+
   # How many Violations should be added if a player fails this Check?
   vl_weight: 5
 
@@ -315,6 +318,15 @@ reach:
 
   # The command to be executed when a Player exceeds the Max Violation Value
   command: cardinal kick %player% Reach Hacks
+
+# Player ESP Check
+playeresp:
+
+  # Should we enable this check?
+  enabled: false
+
+  # How often should we hide other players around the player that he's unable to see?
+  interval: 100
 
 # NoFall Check
 nofall:
