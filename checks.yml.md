@@ -37,23 +37,62 @@ killaura:
   # Should we enable this module?
   direction: true
 
-  # Should we enable this module?
-  accuracy: true
+  # KillAura Accuracy Check
+  accuracy:
 
-  # Should we enable this module?
-  yaw: true
+    # Should we enable this module?
+    enabled: true
 
-  # Should we enable this module?
-  pattern: true
+    # The minimum accuracy a player needs to reach to fail this check
+    accuracy_min: 0.1
 
-  # Should we enable this module?
-  invalid_angle: true
+  # KillAura Yaw Module
+  yaw:
+
+    # Should we enable this module?
+    enabled: true
+
+    # Max yaw calculation
+    max_yaw: 280
+
+  # KillAura Pattern Module
+  pattern:
+
+    # Should we enable this module?
+    enabled: true
+
+    # How many samples does this check need to collect?
+    data_samples: 6
+
+    # The max result a player needs to fail this check
+    max_result: 0.65
+
+  # KillAura Invalid Angle Module
+  invalid_angle:
+
+    # Should we enable this module?
+    enabled: true
+
+    # The max angle a player needs to reach to fail this check
+    max_angle: 0.9
 
   # Should we enable this module?
   rotation: true
 
+  # KillAura Consistency Module
+  consistency:
+
+    # Should we enable this module?
+    enabled: true
+
+    # How many samples does this check need to collect?
+    samples: 80
+
+    # How many hits does this check need to collect in order to compare the hits missed with the successful ones?
+    max_hits: 50
+
   # Should we enable this module?
-  consistency: true
+  wallhit: true
 
   # How many Violations should be added if a player fails this Check?
   vl_weight: 4
@@ -104,7 +143,7 @@ autoclicker:
     enabled: true
 
     # How many Clicks per Second a player needs to go above in order to fail this check?
-    max_cps: 19
+    max_cps: 20
 
   # How many Violations should be added if a player fails this Check?
   vl_weight: 4
@@ -144,24 +183,6 @@ autofish:
 
   # The command to be executed when a Player exceeds the Max Violation Value
   command: cardinal kick %player% AutoFish
-
-# Timer Check
-timer:
-
-  # Should we enable this check?
-  enabled: false
-
-  # How many Violations should be added if a player fails this Check?
-  vl_weight: 2
-
-  # If a Player exceeds this Value, Cardinal will notify the Staff Members
-  min_vl: 8
-
-  # If a Player exceeds this Value, Cardinal will punish the Player and Reset his Violations
-  max_vl: 16
-
-  # The command to be executed when a Player exceeds the Max Violation Value
-  command: cardinal kick %player% Timer
 
 # Criticals Check
 criticals:
@@ -356,7 +377,7 @@ nofall:
 fastregen:
 
   # Should we enable this check?
-  enabled: true
+  enabled: false
 
   # How many Violations should be added if a player fails this Check?
   vl_weight: 2
