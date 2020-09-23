@@ -76,9 +76,6 @@ killaura:
     # The max angle a player needs to reach to fail this check
     max_angle: 0.9
 
-  # Should we enable this module?
-  rotation: true
-
   # KillAura Consistency Module
   consistency:
 
@@ -93,6 +90,18 @@ killaura:
 
   # Should we enable this module?
   wallhit: true
+
+  # KillAura Snap Module
+  snap:
+
+    # Should we enable this module?
+    enabled: true
+
+    # The max yaw a player needs to reach to fail this check
+    max_yaw: 36
+
+    # The max pitch a player needs to reach to fail this check
+    max_pitch: 36
 
   # How many Violations should be added if a player fails this Check?
   vl_weight: 4
@@ -133,8 +142,14 @@ autoclicker:
   # Should we enable this check?
   enabled: true
 
-  # Should we enable this module?
-  a: true
+  # AutoClicker A Module
+  a:
+
+    # Should we enable this module?
+    enabled: true
+
+    # The average deviation a player needs to go below in order to fail this check
+    average: 3.5
 
   # AutoClicker B Module
   b:
@@ -143,7 +158,7 @@ autoclicker:
     enabled: true
 
     # How many Clicks per Second a player needs to go above in order to fail this check?
-    max_cps: 20
+    max_cps: 24
 
   # How many Violations should be added if a player fails this Check?
   vl_weight: 4
