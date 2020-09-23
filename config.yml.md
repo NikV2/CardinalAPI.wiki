@@ -68,20 +68,55 @@ discord:
   # When a player gets Muted?
   mutes: true
 
+# Command settings
+commands_settings:
+
+  # Should we override the default /title command? (Turns /cardinal title to /title)
+  title_override: false
+
+  # Should we override the default /actionbar command? (Turns /cardinal actionbar to /actionbar)
+  actionbar_override: false
+
+  # Should we override the default /kick command? (Turns /cardinal kick to /kick)
+  kick_override: false
+
+  # Should we override the default /ban command? (Turns /cardinal ban to /ban)
+  ban_override: false
+
+  # Should we override the default /mute command? (Turns /cardinal mute to /mute)
+  mute_override: false
+
+  # Should we override the default /report command? (Turns /cardinal report to /report)
+  report_override: false
+
+  # Should we override the default /reports command? (Turns /cardinal reports to /reports)
+  reports_override: false
+
+  # Should we override the default /alert command? (Turns /cardinal alert to /alert)
+  alert_override: false
+
 # General title settings
 title_settings:
 
-  # Would you like to use the default minecraft command in order to send Titles/Subtitles/Actionbar messages? (Highly Recommended)
+  # Would you like to use the default minecraft command in order to send Titles/Subtitles? (Highly Recommended)
   use_default: false
 
   # If the Title exceeds this limit it will convert the rest into a Subtitle (Applies for Color Codes)
   length_limit: 25
+
+  # The fade in time of the title
   fadeintime: 20
+
+  # The show time of the title
   showtime: 80
+
+  # The fade out time of the title
   fadeouttime: 20
 
 # General actionbar settings
 actionbar_settings:
+
+  # Would you like to use the default minecraft command in order to send Actionbar Messages? (Highly Recommended)
   use_default: false
 
 # General kick settings
@@ -98,7 +133,11 @@ kick_settings:
 
 # General ban settings
 ban_settings:
+
+  # Would you like Cardinal to broadcast this action?
   broadcast: true
+
+  # Would you like Cardinal to log this action?
   log_to_file: true
 
   # Would you like to be able to Ban Operators?
@@ -106,7 +145,11 @@ ban_settings:
 
 # General mute settings
 mute_settings:
+
+  # Would you like Cardinal to broadcast this action?
   broadcast: true
+
+  # Would you like Cardinal to log this action?
   log_to_file: true
 
   # Would you like to be able to Mute Operators?
