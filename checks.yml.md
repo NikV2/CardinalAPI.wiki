@@ -32,9 +32,6 @@ killaura:
   angle: true
 
   # Should we enable this module?
-  post: true
-
-  # Should we enable this module?
   direction: true
 
   # KillAura Accuracy Check
@@ -103,6 +100,15 @@ killaura:
     # The max pitch a player needs to reach to fail this check
     max_pitch: 36
 
+  # KillAura KeepSprint Module
+  keepsprint:
+
+    # Should we enable this module?
+    enabled: true
+
+    # The acceleration a player needs to go below in order to fail this check
+    acceleration: 0.027
+
   # How many Violations should be added if a player fails this Check?
   vl_weight: 4
 
@@ -149,7 +155,7 @@ autoclicker:
     enabled: true
 
     # The average deviation a player needs to go below in order to fail this check
-    average: 3.5
+    average: 5.5
 
   # AutoClicker B Module
   b:
@@ -363,30 +369,6 @@ playeresp:
 
   # How often should we hide other players around the player that he's unable to see?
   interval: 100
-
-# NoFall Check
-nofall:
-
-  # Should we enable this check?
-  enabled: true
-
-  # Should we enable this module?
-  a: true
-
-  # How many Violations should be added if a player fails this Check?
-  vl_weight: 5
-
-  # How many times does the Player have to fail this check in order to set him back?
-  setback_fail_times: 4
-
-  # If a Player exceeds this Value, Cardinal will notify the Staff Members
-  min_vl: 25
-
-  # If a Player exceeds this Value, Cardinal will punish the Player and Reset his Violations
-  max_vl: 55
-
-  # The command to be executed when a Player exceeds the Max Violation Value
-  command: cardinal kick %player% NoFall Hacks
 
 # FastRegen Check
 fastregen:
