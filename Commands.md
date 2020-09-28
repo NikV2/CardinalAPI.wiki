@@ -2,6 +2,8 @@
 
 /cardinal vanish - Become invisible
 
+/cardinal verbose - Get verbose information about Cardinal's Checks
+
 /cardinal actionbar <player/all> <text> - Send an Actionbar message to a player or everyone
 
 /cardinal alert <message> - Send a message to all the staff members
