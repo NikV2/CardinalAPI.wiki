@@ -95,6 +95,9 @@ commands_settings:
   # Should we override the default /alert command? (Turns /cardinal alert to /alert)
   alert_override: false
 
+  # Should we override the default /vanish command? (Turns /cardinal vanish to /vanish)
+  vanish_override: false
+
 # General title settings
 title_settings:
 
@@ -154,6 +157,15 @@ mute_settings:
 
   # Would you like to be able to Mute Operators?
   mute_operators: false
+
+# General vanish settings
+vanish_settings:
+
+  # Would you like to see an Actionbar message once you go in vanish? (Disable to save some perfomance)
+  actionbar: true
+
+  # Would you like admins to be able to see vanished players?
+  show_admins: false
 
 # General anti cheat settings
 anti_cheat:
