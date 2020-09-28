@@ -22,6 +22,8 @@ permissions:
       cardinal.commands.ban: true
       cardinal.commands.mute: true
       cardinal.commands.report: true
+      cardinal.commands.verbose: true
+      cardinal.commands.vanish: true
   cardinal.notify:
     description: Gives you access to receive plugin notifications
     default: op
@@ -57,6 +59,12 @@ permissions:
     default: op
   cardinal.commands.mute:
     description: Gives you access to Mute / Unmute Players
+    default: op
+  cardinal.commands.verbose:
+    description: Gives you access to get verbose information about checks
+    default: op
+  cardinal.commands.vanish:
+    description: Gives you access to become invisible
     default: op
   cardinal.bypass.*:
     description: Bypass all of Cardinal's Chat Checks
