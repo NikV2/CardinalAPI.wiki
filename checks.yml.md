@@ -28,6 +28,20 @@ killaura:
     # For how long should the NPC be spawned in ticks? (20 Ticks = 1 Second)
     ticks: 140
 
+  # Machine Learning Module
+  # Cardinal provides a trained model by default, Feel free to train the model yourself!
+  # Please note that this Module is quite heavy and requires a decent server hardware
+  machine_learning:
+
+    # Should we enable this module?
+    enabled: true
+
+    # The duration needed to gather data, The longer the duration the more accurate it is but slower detection
+    duration: 7
+
+    # The minimum amount of data we need to collect in order to check
+    min_data: 5
+
   # Should we enable this module?
   angle: true
 
@@ -42,15 +56,6 @@ killaura:
 
     # The minimum accuracy a player needs to reach to fail this check
     accuracy_min: 0.1
-
-  # KillAura Yaw Module
-  yaw:
-
-    # Should we enable this module?
-    enabled: true
-
-    # Max yaw calculation
-    max_yaw: 280
 
   # KillAura Pattern Module
   pattern:
@@ -80,10 +85,10 @@ killaura:
     enabled: true
 
     # How many samples does this check need to collect?
-    samples: 80
+    samples: 100
 
     # How many hits does this check need to collect in order to compare the hits missed with the successful ones?
-    max_hits: 50
+    max_hits: 70
 
   # Should we enable this module?
   wallhit: true
@@ -95,10 +100,10 @@ killaura:
     enabled: true
 
     # The max yaw a player needs to reach to fail this check
-    max_yaw: 36
+    max_yaw: 37
 
     # The max pitch a player needs to reach to fail this check
-    max_pitch: 36
+    max_pitch: 37
 
   # KillAura KeepSprint Module
   keepsprint:
@@ -111,9 +116,6 @@ killaura:
 
   # How many Violations should be added if a player fails this Check?
   vl_weight: 4
-
-  # Would you like to cancel the Player's action if he fails this Check?
-  cancel: false
 
   # If a Player exceeds this Value, Cardinal will notify the Staff Members
   min_vl: 18
@@ -219,9 +221,6 @@ criticals:
 
   # How many Violations should be added if a player fails this Check?
   vl_weight: 5
-
-  # Would you like to cancel the Player's action if he fails this Check?
-  cancel: true
 
   # If a Player exceeds this Value, Cardinal will notify the Staff Members
   min_vl: 15
