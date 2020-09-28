@@ -1,3 +1,7 @@
+/cardinal train <cheater/legit> - Train the Machine Learning Model
+
+/cardinal vanish - Become invisible
+
 /cardinal actionbar <player/all> <text> - Send an Actionbar message to a player or everyone
 
 /cardinal alert <message> - Send a message to all the staff members
