@@ -8,7 +8,7 @@
 
 **Execute the command /cardinal train cheater and start fighting with the opposing player (Make sure you're on a Hacked Client)**
 
-**Keep fighting using different Combat Styles and angles for each Sample Set that's collected (The collected amount will be shown in the chat like this)
+**Keep fighting using different Combat Styles and angles for each Sample Set that's collected (The collected amount will be shown in the chat like this)**
 ![](https://i.imgur.com/E34E2PC.png)
 
 **Once the proccess is completed, You should see this message**
@@ -24,10 +24,10 @@
 
 **SUGGESTIONS**
 
-Make sure to fight with many different and unique Combat Styles
+- Make sure to fight with many different and unique Combat Styles
 
-Make sure that you are fighting with a Real Player (Not NPCS)
+- Make sure that you are fighting with a Real Player (Not NPCS)
 
-When training, Make sure you use a Blatant KillAura when collecting Cheater samples
+- When training, Make sure you use a Blatant KillAura when collecting Cheater samples
 
 When training, Make sure your opponent can't die so you won't stop Hitting until the Training is done
