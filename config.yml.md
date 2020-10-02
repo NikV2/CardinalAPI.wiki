@@ -202,5 +202,13 @@ mysql:
   database: database
   user: root
   password: ''
-  ssl: false
+
+  # MySQL Connection Pool Settings
+  # Do not change unless you know what you're doing
+  pool_settings:
+    maximum_pool_size: 20
+    minimum_idle: 20
+    maximum_lifetime: 1800000
+    connection_timeout: 10000
+    leak_detection_threshold: 0
 ```
