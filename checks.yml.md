@@ -11,9 +11,6 @@
 # KillAura Check
 killaura:
 
-  # Should we enable this check?
-  enabled: true
-
   # NPC Module
   # This will not add Violations, It will only make some KillAuras useless
   # While also making Cardinal's KillAura Modules more Efficient!
@@ -76,7 +73,7 @@ killaura:
     enabled: true
 
     # The max angle a player needs to reach to fail this check
-    max_angle: 0.9
+    max_angle: 0.95
 
   # KillAura Consistency Module
   consistency:
@@ -93,18 +90,6 @@ killaura:
   # Should we enable this module?
   wallhit: true
 
-  # KillAura Snap Module
-  snap:
-
-    # Should we enable this module?
-    enabled: true
-
-    # The max yaw a player needs to reach to fail this check
-    max_yaw: 37
-
-    # The max pitch a player needs to reach to fail this check
-    max_pitch: 37
-
   # KillAura KeepSprint Module
   keepsprint:
 
@@ -112,7 +97,7 @@ killaura:
     enabled: true
 
     # The acceleration a player needs to go below in order to fail this check
-    acceleration: 0.027
+    acceleration: 0.012
 
   # How many Violations should be added if a player fails this Check?
   vl_weight: 4
@@ -147,9 +132,6 @@ velocity:
 # AutoClicker Check
 autoclicker:
 
-  # Should we enable this check?
-  enabled: true
-
   # AutoClicker A Module
   a:
 
@@ -180,38 +162,8 @@ autoclicker:
   # The command to be executed when a Player exceeds the Max Violation Value
   command: cardinal kick %player% AutoClicker
 
-# AutoFish Check
-autofish:
-
-  # Should we enable this check?
-  enabled: false
-
-  # Should we enable this module?
-  macro: true
-
-  # Should we enable this module?
-  farm: false
-
-  # How many Violations should be added if a player fails this Check?
-  vl_weight: 5
-
-  # Would you like to cancel the Player's action if he fails this Check?
-  cancel: true
-
-  # If a Player exceeds this Value, Cardinal will notify the Staff Members
-  min_vl: 5
-
-  # If a Player exceeds this Value, Cardinal will punish the Player and Reset his Violations
-  max_vl: 15
-
-  # The command to be executed when a Player exceeds the Max Violation Value
-  command: cardinal kick %player% AutoFish
-
 # Criticals Check
 criticals:
-
-  # Should we enable this check?
-  enabled: true
 
   # Should we enable this module?
   a: true
@@ -234,9 +186,6 @@ criticals:
 # Speed Check
 speed:
 
-  # Should we enable this check?
-  enabled: true
-
   # Should we enable this module?
   a: true
 
@@ -257,9 +206,6 @@ speed:
 
 # Fly Check
 fly:
-
-  # Should we enable this check?
-  enabled: true
 
   # Should we enable this module?
   a: true
@@ -285,9 +231,6 @@ fly:
 # BadPackets Check
 badpackets:
 
-  # Should we enable this check?
-  enabled: true
-
   # Should we enable this module?
   a: true
 
@@ -296,9 +239,6 @@ badpackets:
 
   # Should we enable this module?
   c: true
-
-  # Should we enable this module?
-  d: true
 
   # How many Violations should be added if a player fails this Check?
   vl_weight: 5
@@ -314,27 +254,6 @@ badpackets:
 
   # The command to be executed when a Player exceeds the Max Violation Value
   command: cardinal kick %player% BadPackets
-
-# Freecam Check
-freecam:
-
-  # Should we enable this check?
-  enabled: false
-
-  # How often should the Checking task run? (In ticks)
-  interval: 80
-
-  # How many Violations should be added if a player fails this Check?
-  vl_weight: 5
-
-  # If a Player exceeds this Value, Cardinal will notify the Staff Members
-  min_vl: 15
-
-  # If a Player exceeds this Value, Cardinal will punish the Player and Reset his Violations
-  max_vl: 25
-
-  # The command to be executed when a Player exceeds the Max Violation Value
-  command: cardinal kick %player% Freecam
 
 # Reach Check
 reach:
@@ -366,7 +285,7 @@ playeresp:
   # Should we enable this check?
   enabled: false
 
-  # How often should we hide other players around the player that he's unable to see?
+  # How often should we hide other players around the player that he's unable to see? (In ticks)
   interval: 100
 
 # FastRegen Check
@@ -435,9 +354,6 @@ fasteat:
 # Aimbot Check
 aimbot:
 
-  # Should we enable this check?
-  enabled: false
-
   # Should we enable this module?
   a: true
 
@@ -458,9 +374,6 @@ aimbot:
 
 # Scaffold Check
 scaffold:
-
-  # Should we enable this check?
-  enabled: true
 
   # Should we enable this module?
   a: true
