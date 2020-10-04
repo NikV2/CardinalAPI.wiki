@@ -176,9 +176,6 @@ anti_cheat:
   # Would you like Cardinal to hook to your Server's Anti Cheat? (This will add Violations to your Anti Cheat instead)
   anticheat_hook: true
 
-  # Should Cardinal's Packet Listener Hook into ProtocolLib If it's available?
-  use_protocollib: false
-
   # Would you like Cardinal's Anti Cheat to ignore Operators? (It's highly suggested you keep this off for Maximum Perfomance)
   ignore_operators: false
 
