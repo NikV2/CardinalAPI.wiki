@@ -167,6 +167,9 @@ vanish_settings:
   # Would you like admins to be able to see vanished players?
   show_admins: false
 
+  # Would you like to get the Night Vision effect when vanished?
+  night_vision: true
+
 # General anti cheat settings
 anti_cheat:
 
@@ -189,7 +192,7 @@ anti_cheat:
   server_tps_threshold: 16.5
 
   # Would you like Cardinal to Log detailed Information when a player Gets punished for cheating? (Useful for Reporting False Positives)
-  log_verbose_information: false
+  log_verbose_information: true
 
 # MySQL Settings, If MySQL is false SQLite Will be used instead
 mysql:
