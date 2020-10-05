@@ -37,7 +37,7 @@ killaura:
     duration: 7
 
     # The minimum amount of data we need to collect in order to check
-    min_data: 5
+    min_data: 20
 
   # Should we enable this module?
   angle: true
