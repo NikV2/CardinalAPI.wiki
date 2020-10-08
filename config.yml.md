@@ -164,9 +164,6 @@ vanish_settings:
   # Would you like to see an Actionbar message once you go in vanish? (Disable to save some perfomance)
   actionbar: true
 
-  # Would you like admins to be able to see vanished players?
-  show_admins: false
-
   # Would you like to get the Night Vision effect when vanished?
   night_vision: true
 
@@ -206,9 +203,9 @@ mysql:
   # MySQL Connection Pool Settings
   # Do not change unless you know what you're doing
   pool_settings:
-    maximum_pool_size: 20
-    minimum_idle: 20
+    maximum_pool_size: 50
+    minimum_idle: 30
     maximum_lifetime: 1800000
-    connection_timeout: 10000
+    connection_timeout: 30000
     leak_detection_threshold: 0
 ```
