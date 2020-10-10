@@ -7,7 +7,7 @@ CardinalAPI api = CardinalAPIProvider.getAPI();
 **Let's try to get the Player's Ping as an example**
 
 ```java
-api.getPing(player); //Returns an integer of the player's Ping using Reflection
+api.getPing(player); //Returns a double of the player's Ping using Reflection
 ```
 
 **Now, Let's try to use an Event and add a Broadcast message as an example**
