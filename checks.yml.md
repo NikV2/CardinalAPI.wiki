@@ -11,9 +11,7 @@
 # KillAura Check
 killaura:
 
-  # NPC Module
-  # This will not add Violations, It will only make some KillAuras useless
-  # While also making Cardinal's KillAura Modules more Efficient!
+  # NPC Module (Forcefield)
   npc:
 
     # Should we enable this module?
@@ -22,8 +20,17 @@ killaura:
     # Should we run this on a different Thread? (Highly Recommended)
     async: true
 
+    # The distance between the NPC and the Player
+    distance: -2.5
+
+    # The height between the NPC and the Player
+    height: 1.55
+
     # For how long should the NPC be spawned in ticks? (20 Ticks = 1 Second)
-    ticks: 140
+    living_ticks: 140
+
+    # The ticks between teleporting the NPC behind the player (Low ticks = Faster teleporting but less Forcefield Detections)
+    teleport_ticks: 1
 
   # Machine Learning Module
   # Cardinal provides a trained model by default, Feel free to train the model yourself!
@@ -85,7 +92,7 @@ killaura:
     samples: 100
 
     # How many hits does this check need to collect in order to compare the hits missed with the successful ones?
-    max_hits: 70
+    max_hits: 75
 
   # Should we enable this module?
   wallhit: true
@@ -377,9 +384,6 @@ scaffold:
 
   # Should we enable this module?
   a: true
-
-  # Should we enable this module?
-  b: true
 
   # How many Violations should be added if a player fails this Check?
   vl_weight: 5
