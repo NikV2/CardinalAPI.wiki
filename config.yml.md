@@ -98,6 +98,9 @@ commands_settings:
   # Should we override the default /vanish command? (Turns /cardinal vanish to /vanish)
   vanish_override: false
 
+  # Should we override the default /lockdown command? (Turns /cardinal lockdown to /lockdown)
+  lockdown_override: true
+
 # General title settings
 title_settings:
 
