@@ -24,6 +24,10 @@ permissions:
       cardinal.commands.report: true
       cardinal.commands.verbose: true
       cardinal.commands.vanish: true
+      cardinal.commands.lockdown: true
+  cardinal.lockdown:
+    description: Gives you access to Join when the Server is in maintenance mode
+    default: op
   cardinal.notify:
     description: Gives you access to receive plugin notifications
     default: op
@@ -41,6 +45,9 @@ permissions:
     default: op
   cardinal.commands.kick:
     description: Gives you access to Kick Players
+    default: op
+  cardinal.commands.lockdown:
+    description: Gives you access to Lockdown the Server
     default: op
   cardinal.commands.reload:
     description: Gives you access to Reload Cardinal
