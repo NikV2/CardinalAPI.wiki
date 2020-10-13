@@ -1,3 +1,5 @@
+/cardinal lockdown - Perform a server lockdown, Kicks all members and enables maintenance mode
+
 /cardinal train <cheater/legit> - Train the Machine Learning Model
 
 /cardinal vanish - Become invisible
@@ -9,6 +11,10 @@
 /cardinal alert <message> - Send a message to all the staff members
 
 /cardinal ban <player> <duration> <reason> - Ban a player from the Server
+
+/cardinal ipban <player> <duration> <reason> - IP Ban a player from the Server
+
+/cardinal ipunban <player> - Unban a banned player's ip
 
 /cardinal clear - Clear the chat
 
