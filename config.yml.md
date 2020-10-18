@@ -99,7 +99,10 @@ commands_settings:
   vanish_override: false
 
   # Should we override the default /lockdown command? (Turns /cardinal lockdown to /lockdown)
-  lockdown_override: true
+  lockdown_override: false
+
+  # Should we override the default /bc command? (Turns /cardinal bc to /bc)
+  bc_override: false
 
 # General title settings
 title_settings:
