@@ -23,9 +23,6 @@ optimization:
     # The max amount of entities allowed inside a Chunk
     max_entities: 40
 
-    # Would you like this task to be run Asynchronously?
-    asynchronous: false
-
     # Would you like Cardinal to broadcast this Event?
     broadcast: true
 
@@ -326,6 +323,9 @@ antibot:
     # Would you like to enable Cardinal's VPN Check?
     enabled: true
 
+    # Should we blacklist users that get detected for VPN/Proxy? (Enable to improve perfomance)
+    blacklist: true
+
     # https://proxycheck.io
     proxycheck:
 
@@ -334,12 +334,6 @@ antibot:
 
       # Optional API Key
       key: ''
-
-    # https://iptrooper.net
-    iptrooper:
-
-      # Should we use this service?
-      enabled: true
 
     # https://vpnblocker.net
     vpnblocker:
