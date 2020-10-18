@@ -11,8 +11,8 @@
 # KillAura Check
 killaura:
 
-  # NPC Module (Forcefield)
-  npc:
+  # Forcefield Module (NPC)
+  forcefield:
 
     # Should we enable this module?
     enabled: true
@@ -109,14 +109,13 @@ killaura:
   # How many Violations should be added if a player fails this Check?
   vl_weight: 4
 
-  # If a Player exceeds this Value, Cardinal will notify the Staff Members
-  min_vl: 18
-
-  # If a Player exceeds this Value, Cardinal will punish the Player and Reset his Violations
-  max_vl: 34
-
-  # The command to be executed when a Player exceeds the Max Violation Value
-  command: cardinal kick %player% KillAura
+  # Commands List
+  # <vl>: <command> - If the <vl> reaches this amount, Cardinal will execute the <command>
+  # Note: The last command on this list will always reset the player's violations
+  commands:
+    '12': cardinal alert &6%player% &ffailed &6KillAura &fcheck &6#1
+    '20': cardinal alert &6%player% &ffailed &6KillAura &fcheck &6#2
+    '28': cardinal kick %player% KillAura
 
 # Velocity Check
 velocity:
@@ -127,14 +126,13 @@ velocity:
   # How many Violations should be added if a player fails this Check?
   vl_weight: 4
 
-  # If a Player exceeds this Value, Cardinal will notify the Staff Members
-  min_vl: 12
-
-  # If a Player exceeds this Value, Cardinal will punish the Player and Reset his Violations
-  max_vl: 24
-
-  # The command to be executed when a Player exceeds the Max Violation Value
-  command: cardinal kick %player% Abnormal Velocity
+  # Commands List
+  # <vl>: <command> - If the <vl> reaches this amount, Cardinal will execute the <command>
+  # Note: The last command on this list will always reset the player's violations
+  commands:
+    '8': cardinal alert &6%player% &ffailed &6Velocity &fcheck &6#1
+    '16': cardinal alert &6%player% &ffailed &6Velocity &fcheck &6#2
+    '22': cardinal kick %player% Abnormal Velocity
 
 # AutoClicker Check
 autoclicker:
@@ -158,16 +156,15 @@ autoclicker:
     max_cps: 24
 
   # How many Violations should be added if a player fails this Check?
-  vl_weight: 4
+  vl_weight: 2
 
-  # If a Player exceeds this Value, Cardinal will notify the Staff Members
-  min_vl: 8
-
-  # If a Player exceeds this Value, Cardinal will punish the Player and Reset his Violations
-  max_vl: 14
-
-  # The command to be executed when a Player exceeds the Max Violation Value
-  command: cardinal kick %player% AutoClicker
+  # Commands List
+  # <vl>: <command> - If the <vl> reaches this amount, Cardinal will execute the <command>
+  # Note: The last command on this list will always reset the player's violations
+  commands:
+    '8': cardinal alert &6%player% &ffailed &6AutoClicker &fcheck &6#1
+    '16': cardinal alert &6%player% &ffailed &6AutoClicker &fcheck &6#2
+    '22': cardinal kick %player% AutoClicker
 
 # Criticals Check
 criticals:
@@ -181,14 +178,13 @@ criticals:
   # How many Violations should be added if a player fails this Check?
   vl_weight: 5
 
-  # If a Player exceeds this Value, Cardinal will notify the Staff Members
-  min_vl: 15
-
-  # If a Player exceeds this Value, Cardinal will punish the Player and Reset his Violations
-  max_vl: 25
-
-  # The command to be executed when a Player exceeds the Max Violation Value
-  command: cardinal kick %player% Invalid Criticals
+  # Commands List
+  # <vl>: <command> - If the <vl> reaches this amount, Cardinal will execute the <command>
+  # Note: The last command on this list will always reset the player's violations
+  commands:
+    '15': cardinal alert &6%player% &ffailed &6Criticals &fcheck &6#1
+    '25': cardinal alert &6%player% &ffailed &6Criticals &fcheck &6#2
+    '35': cardinal kick %player% Invalid Criticals
 
 # Speed Check
 speed:
@@ -196,20 +192,19 @@ speed:
   # Should we enable this module?
   a: true
 
+  # Should we Setback players if they fail this check?
+  setback: true
+
   # How many Violations should be added if a player fails this Check?
   vl_weight: 2
 
-  # How many times does the Player have to fail this check in order to set him back?
-  setback_fail_times: 4
-
-  # If a Player exceeds this Value, Cardinal will notify the Staff Members
-  min_vl: 20
-
-  # If a Player exceeds this Value, Cardinal will punish the Player and Reset his Violations
-  max_vl: 50
-
-  # The command to be executed when a Player exceeds the Max Violation Value
-  command: cardinal kick %player% Movement Related Hacks
+  # Commands List
+  # <vl>: <command> - If the <vl> reaches this amount, Cardinal will execute the <command>
+  # Note: The last command on this list will always reset the player's violations
+  commands:
+    '14': cardinal alert &6%player% &ffailed &6Speed &fcheck &6#1
+    '26': cardinal alert &6%player% &ffailed &6Speed &fcheck &6#2
+    '34': cardinal kick %player% Movement Related Hacks
 
 # Fly Check
 fly:
@@ -220,20 +215,19 @@ fly:
   # Should we enable this module?
   b: true
 
+  # Should we Setback players if they fail this check?
+  setback: true
+
   # How many Violations should be added if a player fails this Check?
   vl_weight: 2
 
-  # How many times does the Player have to fail this check in order to set him back?
-  setback_fail_times: 4
-
-  # If a Player exceeds this Value, Cardinal will notify the Staff Members
-  min_vl: 20
-
-  # If a Player exceeds this Value, Cardinal will punish the Player and Reset his Violations
-  max_vl: 50
-
-  # The command to be executed when a Player exceeds the Max Violation Value
-  command: cardinal kick %player% Fly Related Hacks
+  # Commands List
+  # <vl>: <command> - If the <vl> reaches this amount, Cardinal will execute the <command>
+  # Note: The last command on this list will always reset the player's violations
+  commands:
+    '14': cardinal alert &6%player% &ffailed &6Fly &fcheck &6#1
+    '26': cardinal alert &6%player% &ffailed &6Fly &fcheck &6#2
+    '34': cardinal kick %player% Fly Related Hacks
 
 # BadPackets Check
 badpackets:
@@ -247,20 +241,19 @@ badpackets:
   # Should we enable this module?
   c: true
 
-  # How many Violations should be added if a player fails this Check?
-  vl_weight: 5
-
   # Would you like to cancel the Player's action if he fails this Check?
   cancel: true
 
-  # If a Player exceeds this Value, Cardinal will notify the Staff Members
-  min_vl: 25
+  # How many Violations should be added if a player fails this Check?
+  vl_weight: 5
 
-  # If a Player exceeds this Value, Cardinal will punish the Player and Reset his Violations
-  max_vl: 45
-
-  # The command to be executed when a Player exceeds the Max Violation Value
-  command: cardinal kick %player% BadPackets
+  # Commands List
+  # <vl>: <command> - If the <vl> reaches this amount, Cardinal will execute the <command>
+  # Note: The last command on this list will always reset the player's violations
+  commands:
+    '15': cardinal alert &6%player% &ffailed &6BadPackets &fcheck &6#1
+    '30': cardinal alert &6%player% &ffailed &6BadPackets &fcheck &6#2
+    '40': cardinal kick %player% BadPackets
 
 # Reach Check
 reach:
@@ -271,20 +264,19 @@ reach:
   # Maximum reach distance (Survival only)
   max_reach: 3.5
 
-  # How many Violations should be added if a player fails this Check?
-  vl_weight: 5
-
   # Would you like to cancel the Player's action if he fails this Check?
   cancel: true
 
-  # If a Player exceeds this Value, Cardinal will notify the Staff Members
-  min_vl: 15
+  # How many Violations should be added if a player fails this Check?
+  vl_weight: 5
 
-  # If a Player exceeds this Value, Cardinal will punish the Player and Reset his Violations
-  max_vl: 25
-
-  # The command to be executed when a Player exceeds the Max Violation Value
-  command: cardinal kick %player% Reach Hacks
+  # Commands List
+  # <vl>: <command> - If the <vl> reaches this amount, Cardinal will execute the <command>
+  # Note: The last command on this list will always reset the player's violations
+  commands:
+    '15': cardinal alert &6%player% &ffailed &6Reach &fcheck &6#1
+    '25': cardinal alert &6%player% &ffailed &6Reach &fcheck &6#2
+    '35': cardinal kick %player% Reach
 
 # Player ESP Check
 playeresp:
@@ -301,20 +293,19 @@ fastregen:
   # Should we enable this check?
   enabled: false
 
-  # How many Violations should be added if a player fails this Check?
-  vl_weight: 2
-
   # Would you like to cancel the Player's action if he fails this Check?
   cancel: true
 
-  # If a Player exceeds this Value, Cardinal will notify the Staff Members
-  min_vl: 10
+  # How many Violations should be added if a player fails this Check?
+  vl_weight: 2
 
-  # If a Player exceeds this Value, Cardinal will punish the Player and Reset his Violations
-  max_vl: 25
-
-  # The command to be executed when a Player exceeds the Max Violation Value
-  command: cardinal kick %player% FastRegen Hacks
+  # Commands List
+  # <vl>: <command> - If the <vl> reaches this amount, Cardinal will execute the <command>
+  # Note: The last command on this list will always reset the player's violations
+  commands:
+    '8': cardinal alert &6%player% &ffailed &6FastRegen &fcheck &6#1
+    '12': cardinal alert &6%player% &ffailed &6FastRegen &fcheck &6#2
+    '16': cardinal kick %player% FastRegen
 
 # FastBow Check
 fastbow:
@@ -322,20 +313,19 @@ fastbow:
   # Should we enable this check?
   enabled: true
 
-  # How many Violations should be added if a player fails this Check?
-  vl_weight: 2
-
   # Would you like to cancel the Player's action if he fails this Check?
   cancel: true
 
-  # If a Player exceeds this Value, Cardinal will notify the Staff Members
-  min_vl: 10
+  # How many Violations should be added if a player fails this Check?
+  vl_weight: 2
 
-  # If a Player exceeds this Value, Cardinal will punish the Player and Reset his Violations
-  max_vl: 25
-
-  # The command to be executed when a Player exceeds the Max Violation Value
-  command: cardinal kick %player% FastBow Hacks
+  # Commands List
+  # <vl>: <command> - If the <vl> reaches this amount, Cardinal will execute the <command>
+  # Note: The last command on this list will always reset the player's violations
+  commands:
+    '8': cardinal alert &6%player% &ffailed &6FastBow &fcheck &6#1
+    '12': cardinal alert &6%player% &ffailed &6FastBow &fcheck &6#2
+    '16': cardinal kick %player% FastBow
 
 # FastEat Check
 fasteat:
@@ -343,20 +333,19 @@ fasteat:
   # Should we enable this check?
   enabled: true
 
-  # How many Violations should be added if a player fails this Check?
-  vl_weight: 2
-
   # Would you like to cancel the Player's action if he fails this Check?
   cancel: true
 
-  # If a Player exceeds this Value, Cardinal will notify the Staff Members
-  min_vl: 10
+  # How many Violations should be added if a player fails this Check?
+  vl_weight: 2
 
-  # If a Player exceeds this Value, Cardinal will punish the Player and Reset his Violations
-  max_vl: 25
-
-  # The command to be executed when a Player exceeds the Max Violation Value
-  command: cardinal kick %player% FastEat Hacks
+  # Commands List
+  # <vl>: <command> - If the <vl> reaches this amount, Cardinal will execute the <command>
+  # Note: The last command on this list will always reset the player's violations
+  commands:
+    '8': cardinal alert &6%player% &ffailed &6FastEat &fcheck &6#1
+    '12': cardinal alert &6%player% &ffailed &6FastEat &fcheck &6#2
+    '16': cardinal kick %player% FastEat
 
 # Aimbot Check
 aimbot:
@@ -370,14 +359,13 @@ aimbot:
   # How many Violations should be added if a player fails this Check?
   vl_weight: 5
 
-  # If a Player exceeds this Value, Cardinal will notify the Staff Members
-  min_vl: 25
-
-  # If a Player exceeds this Value, Cardinal will punish the Player and Reset his Violations
-  max_vl: 50
-
-  # The command to be executed when a Player exceeds the Max Violation Value
-  command: cardinal kick %player% Aimbot Hacks
+  # Commands List
+  # <vl>: <command> - If the <vl> reaches this amount, Cardinal will execute the <command>
+  # Note: The last command on this list will always reset the player's violations
+  commands:
+    '20': cardinal alert &6%player% &ffailed &6Aimbot &fcheck &6#1
+    '30': cardinal alert &6%player% &ffailed &6Aimbot &fcheck &6#2
+    '45': cardinal kick %player% Aimbot
 
 # Scaffold Check
 scaffold:
@@ -385,18 +373,17 @@ scaffold:
   # Should we enable this module?
   a: true
 
-  # How many Violations should be added if a player fails this Check?
-  vl_weight: 5
-
   # Would you like to cancel the Player's action if he fails this Check?
   cancel: true
 
-  # If a Player exceeds this Value, Cardinal will notify the Staff Members
-  min_vl: 30
+  # How many Violations should be added if a player fails this Check?
+  vl_weight: 5
 
-  # If a Player exceeds this Value, Cardinal will punish the Player and Reset his Violations
-  max_vl: 65
-
-  # The command to be executed when a Player exceeds the Max Violation Value
-  command: cardinal kick %player% Scaffold Hacks
+  # Commands List
+  # <vl>: <command> - If the <vl> reaches this amount, Cardinal will execute the <command>
+  # Note: The last command on this list will always reset the player's violations
+  commands:
+    '20': cardinal alert &6%player% &ffailed &6Scaffold &fcheck &6#1
+    '30': cardinal alert &6%player% &ffailed &6Scaffold &fcheck &6#2
+    '45': cardinal kick %player% Scaffold
 ```
