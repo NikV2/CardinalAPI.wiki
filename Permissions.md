@@ -25,6 +25,7 @@ permissions:
       cardinal.commands.verbose: true
       cardinal.commands.vanish: true
       cardinal.commands.lockdown: true
+      cardinal.commands.broadcast: true
   cardinal.lockdown:
     description: Gives you access to Join when the Server is in maintenance mode
     default: op
@@ -72,6 +73,9 @@ permissions:
     default: op
   cardinal.commands.vanish:
     description: Gives you access to become invisible
+    default: op
+  cardinal.commands.broadcast:
+    description: Gives you access to Broadcast messages
     default: op
   cardinal.bypass.*:
     description: Bypass all of Cardinal's Chat Checks
