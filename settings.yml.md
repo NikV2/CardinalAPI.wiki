@@ -299,6 +299,14 @@ antibot:
   # Would you like to have a Delay between reconnects? (-1 to disable)
   reconnect_delay: 5
 
+  # Player names listed here will be completely ignored from the AntiBot
+  # It is suggested that you add your Staff Members in this list
+  # In order to save some perfomance
+  whitelist:
+  - owner
+  - admin
+  - moderator
+
   # Attack Properties
   attack:
 
@@ -370,6 +378,17 @@ exploit:
 
   # Prevents some types of server crashers (This has been fixed in the Latest Versions of Minecraft)
   custompayload: true
+
+  # Creative Items Properties
+  creative_items:
+
+    # Should we prevent specific items from being obtained from creative?
+    enabled: true
+
+    # Items listed below will no longer be obtainable
+    list:
+    - END_PORTAL
+    - NETHER_PORTAL
 
   # Disabled Commands Properties
   disabled_commands:
