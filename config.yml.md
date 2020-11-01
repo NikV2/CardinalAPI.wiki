@@ -104,6 +104,9 @@ commands_settings:
   # Should we override the default /bc command? (Turns /cardinal bc to /bc)
   bc_override: false
 
+  # Should we override the default /staff command? (Turns /cardinal staff to /staff)
+  staff_override: false
+
 # General title settings
 title_settings:
 
