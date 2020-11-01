@@ -11,6 +11,15 @@
 # Optimization Settings
 optimization:
 
+  # Would you like Cardinal to clear old server log files?
+  log_purger:
+
+    # Should we enable this?
+    enabled: true
+
+    # Logs older than this amount of days will be cleared by Cardinal
+    days: 7
+
   # Would you like Cardinal to clear Entities if they exceed a specific amount inside a Chunk?
   entity_chunk_limit:
 
@@ -157,7 +166,7 @@ chat:
   console_filter:
 
     # Would you like Cardinal to filter specific console messages?
-    enabled: true
+    enabled: false
 
     # Words listed below will be hidden from the Console (Can save up some CPU Usage in certain scenarios)
     list:
@@ -189,10 +198,10 @@ chat:
   broadcaster:
 
     # Should we enable this?
-    enabled: true
+    enabled: false
 
     # Should this task be run Asynchronously?
-    async: false
+    async: true
 
     # The Broadcaster Interval in Ticks (3 Minutes by default)
     interval: 3600
