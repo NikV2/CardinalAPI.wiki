@@ -1,3 +1,5 @@
+/cardinal staff - Turns the staff chat on/off
+
 /cardinal lockdown - Perform a server lockdown, Kicks all members and enables maintenance mode
 
 /cardinal train <cheater/legit> - Train the Machine Learning Model
