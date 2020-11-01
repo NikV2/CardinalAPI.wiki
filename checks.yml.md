@@ -68,10 +68,10 @@ killaura:
     enabled: true
 
     # How many samples does this check need to collect?
-    data_samples: 6
+    data_samples: 10
 
-    # The max result a player needs to fail this check
-    max_result: 0.65
+    # The minimum deviation a player needs to reach to fail this check
+    deviation: 0.75
 
   # KillAura Invalid Angle Module
   invalid_angle:
@@ -92,7 +92,7 @@ killaura:
     samples: 100
 
     # How many hits does this check need to collect in order to compare the hits missed with the successful ones?
-    max_hits: 75
+    max_hits: 80
 
   # Should we enable this module?
   wallhit: true
@@ -104,7 +104,7 @@ killaura:
     enabled: true
 
     # The acceleration a player needs to go below in order to fail this check
-    acceleration: 0.012
+    acceleration: 0.01
 
   # How many Violations should be added if a player fails this Check?
   vl_weight: 4
@@ -263,9 +263,6 @@ reach:
 
   # Maximum reach distance (Survival only)
   max_reach: 3.5
-
-  # Would you like to cancel the Player's action if he fails this Check?
-  cancel: true
 
   # How many Violations should be added if a player fails this Check?
   vl_weight: 5
