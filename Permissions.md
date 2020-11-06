@@ -26,6 +26,7 @@ permissions:
       cardinal.commands.vanish: true
       cardinal.commands.lockdown: true
       cardinal.commands.broadcast: true
+      cardinal.commands.staff: true
   cardinal.lockdown:
     description: Gives you access to Join when the Server is in maintenance mode
     default: op
@@ -46,6 +47,9 @@ permissions:
     default: op
   cardinal.commands.kick:
     description: Gives you access to Kick Players
+    default: op
+  cardinal.commands.staff:
+    description: Gives you access to Use the Staff Chat
     default: op
   cardinal.commands.lockdown:
     description: Gives you access to Lockdown the Server
