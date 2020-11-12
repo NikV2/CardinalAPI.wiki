@@ -215,6 +215,9 @@ fly:
   # Should we enable this module?
   b: true
 
+  # Should we enable this module?
+  c: true
+
   # Should we Setback players if they fail this check?
   setback: true
 
@@ -240,6 +243,15 @@ badpackets:
 
   # Should we enable this module?
   c: true
+
+  # BadPackets D (PingSpoof) Module
+  d:
+
+    # Should we enable this module?
+    enabled: true
+
+    # The maximum difference between the player's ping and Cardinal's way of measuring his actual ping
+    max_difference: 500
 
   # Would you like to cancel the Player's action if he fails this Check?
   cancel: true
@@ -343,26 +355,6 @@ fasteat:
     '8': cardinal alert &6%player% &ffailed &6FastEat &fcheck &6#1
     '12': cardinal alert &6%player% &ffailed &6FastEat &fcheck &6#2
     '16': cardinal kick %player% FastEat
-
-# Aimbot Check
-aimbot:
-
-  # Should we enable this module?
-  a: true
-
-  # Should we enable this module?
-  b: true
-
-  # How many Violations should be added if a player fails this Check?
-  vl_weight: 5
-
-  # Commands List
-  # <vl>: <command> - If the <vl> reaches this amount, Cardinal will execute the <command>
-  # Note: The last command on this list will always reset the player's violations
-  commands:
-    '20': cardinal alert &6%player% &ffailed &6Aimbot &fcheck &6#1
-    '30': cardinal alert &6%player% &ffailed &6Aimbot &fcheck &6#2
-    '45': cardinal kick %player% Aimbot
 
 # Scaffold Check
 scaffold:
