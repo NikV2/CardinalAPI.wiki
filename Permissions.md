@@ -90,6 +90,7 @@ permissions:
       cardinal.bypass.commandspam: true
       cardinal.bypass.spam: true
       cardinal.bypass.swearing: true
+      cardinal.bypass.anticheat: true
   cardinal.bypass.advertise:
     description: Bypass the Advertisement Check
     default: false
@@ -107,5 +108,8 @@ permissions:
     default: false
   cardinal.emojis:
     description: Gives access to use Emojis
+    default: false
+  cardinal.bypass.anticheat:
+    description: Bypass Cardinal's Anti Cheat
     default: false
 ```
