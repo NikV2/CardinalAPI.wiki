@@ -153,7 +153,7 @@ autoclicker:
     enabled: true
 
     # How many Clicks per Second a player needs to go above in order to fail this check?
-    max_cps: 24
+    max_cps: 30
 
   # How many Violations should be added if a player fails this Check?
   vl_weight: 2
