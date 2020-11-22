@@ -1,3 +1,4 @@
+```yaml
 # +----------------------------------------------------------------------------------------------+
 # |                                                                                              |
 # |                                            Cardinal                                          |
@@ -219,3 +220,4 @@ mysql:
     maximum_lifetime: 1800000
     connection_timeout: 30000
     leak_detection_threshold: 0
+```
