@@ -1,4 +1,3 @@
-```yaml
 # +----------------------------------------------------------------------------------------------+
 # |                                                                                              |
 # |                                            Cardinal                                          |
@@ -210,6 +209,7 @@ mysql:
   database: database
   user: root
   password: ''
+  use_ssl: false
 
   # MySQL Connection Pool Settings
   # Do not change unless you know what you're doing
@@ -219,4 +219,3 @@ mysql:
     maximum_lifetime: 1800000
     connection_timeout: 30000
     leak_detection_threshold: 0
-```
