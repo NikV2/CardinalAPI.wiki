@@ -11,7 +11,7 @@
 # KillAura Check
 killaura:
 
-  # Forcefield Module (NPC)
+  # KillAura Forcefield Module (NPC)
   forcefield:
 
     # Should we enable this module?
@@ -32,10 +32,10 @@ killaura:
     # The ticks between teleporting the NPC behind the player (Low ticks = Faster teleporting but less Forcefield Detections)
     teleport_ticks: 1
 
-  # Machine Learning Module
+  # Neural Network Module
   # Cardinal provides a trained model by default, Feel free to train the model yourself!
-  # Please note that this Module is quite heavy and requires a decent server hardware
-  machine_learning:
+  # Please note that this Module is quite heavy and requires a decent server CPU
+  neural_network:
 
     # Should we enable this module?
     enabled: true
@@ -43,8 +43,20 @@ killaura:
     # The duration needed to gather data, The longer the duration the more accurate it is but slower detection
     duration: 7
 
-    # The minimum amount of data we need to collect in order to check
-    min_data: 20
+    # How many times does the player need to click?
+    clicks: 30
+
+    # How many times does the player need to hit the target?
+    hits: 5
+
+    # How many times does the player need to rotate their head?
+    rotations: 70
+
+    # How many times does the player need to move?
+    movements: 35
+
+    # The percentage a cheater needs to exceed in order to fail this check
+    percentage: 50.0
 
   # Should we enable this module?
   angle: true
@@ -91,7 +103,7 @@ killaura:
     # How many samples does this check need to collect?
     samples: 100
 
-    # How many hits does this check need to collect in order to compare the hits missed with the successful ones?
+    # How many accurate hits does the player need to make in order to fail this check?
     max_hits: 80
 
   # Should we enable this module?
@@ -253,9 +265,6 @@ badpackets:
     # The maximum difference between the player's ping and Cardinal's way of measuring his actual ping
     max_difference: 500
 
-  # Would you like to cancel the Player's action if he fails this Check?
-  cancel: true
-
   # How many Violations should be added if a player fails this Check?
   vl_weight: 5
 
@@ -375,4 +384,5 @@ scaffold:
     '20': cardinal alert &6%player% &ffailed &6Scaffold &fcheck &6#1
     '30': cardinal alert &6%player% &ffailed &6Scaffold &fcheck &6#2
     '45': cardinal kick %player% Scaffold
+
 ```
