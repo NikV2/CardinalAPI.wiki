@@ -22,7 +22,6 @@ permissions:
       cardinal.commands.ban: true
       cardinal.commands.mute: true
       cardinal.commands.report: true
-      cardinal.commands.verbose: true
       cardinal.commands.vanish: true
       cardinal.commands.lockdown: true
       cardinal.commands.broadcast: true
@@ -72,9 +71,6 @@ permissions:
   cardinal.commands.mute:
     description: Gives you access to Mute / Unmute Players
     default: op
-  cardinal.commands.verbose:
-    description: Gives you access to get verbose information about checks
-    default: op
   cardinal.commands.vanish:
     description: Gives you access to become invisible
     default: op
@@ -90,7 +86,6 @@ permissions:
       cardinal.bypass.commandspam: true
       cardinal.bypass.spam: true
       cardinal.bypass.swearing: true
-      cardinal.bypass.anticheat: true
   cardinal.bypass.advertise:
     description: Bypass the Advertisement Check
     default: false
@@ -108,8 +103,5 @@ permissions:
     default: false
   cardinal.emojis:
     description: Gives access to use Emojis
-    default: false
-  cardinal.bypass.anticheat:
-    description: Bypass Cardinal's Anti Cheat
     default: false
 ```
