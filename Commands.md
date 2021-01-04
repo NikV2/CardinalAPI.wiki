@@ -2,13 +2,9 @@
 
 /cardinal lockdown - Perform a server lockdown, Kicks all members and enables maintenance mode
 
-/cardinal train <cheater/legit> - Train the Machine Learning Model
-
 /cardinal bc <message> - Broadcast a message to every online player
 
 /cardinal vanish - Become invisible
-
-/cardinal verbose - Get verbose information about Cardinal's Checks
 
 /cardinal actionbar <player/all> <text> - Send an Actionbar message to a player or everyone
 
