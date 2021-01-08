@@ -4,6 +4,8 @@
 
 /cardinal bc <message> - Broadcast a message to every online player
 
+/cardinal warn <player> <reason> - Warn a player for a specific reason
+
 /cardinal vanish - Become invisible
 
 /cardinal actionbar <player/all> <text> - Send an Actionbar message to a player or everyone
@@ -28,7 +30,7 @@
 
 /cardinal report <player> - Report a player
 
-/cardinal reports - Check the reports
+/cardinal reports <player> - See a player's reports or all of them
 
 /cardinal title <player/all> <title> - Send a title to a player or everyone
 
