@@ -30,7 +30,7 @@
 
 /cardinal report <player> - Report a player
 
-/cardinal reports <player> - See a player's reports or all of them
+/cardinal reports <player> - See a player's reports
 
 /cardinal title <player/all> <title> - Send a title to a player or everyone
 
