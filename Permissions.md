@@ -21,6 +21,7 @@ permissions:
       cardinal.commands.alert: true
       cardinal.commands.ban: true
       cardinal.commands.mute: true
+      cardinal.commands.warn: true
       cardinal.commands.report: true
       cardinal.commands.vanish: true
       cardinal.commands.lockdown: true
@@ -40,6 +41,9 @@ permissions:
     default: op
   cardinal.commands.reports:
     description: Gives you access to see the Reported Players
+    default: op
+  cardinal.commands.warn:
+    description: Gives you access to warn players
     default: op
   cardinal.commands.clear:
     description: Gives you access to clear the chat
