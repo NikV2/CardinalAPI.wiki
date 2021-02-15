@@ -78,7 +78,7 @@ optimization:
     freeze_natural_behavior: true
 
     # Would you like Cardinal to call the JVM Garbage Collector in order to save up some memory?
-    call_garbage_collector: true
+    call_garbage_collector: false
 
 # Chat Settings
 chat:
@@ -378,6 +378,9 @@ exploit:
 
   # Should we log when a Player attempts to Exploit?
   log_to_file: true
+
+  # Prevents invalid position packets
+  packet: true
 
   # Invalid UUID/Address (Enable if you're running BungeeCord)
   uuid_spoof: false
